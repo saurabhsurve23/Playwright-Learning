@@ -1,3 +1,44 @@
 # Playwright Automation
 
 How to create Playwright project from initial stage
+
+1. create project structure -  npm init playwright@latest
+
+Language, github workflow etc will be asked
+
+2. it has inbuilt browsers - chromium, firefox, webkit
+
+
+##################################################################
+
+import playwright 
+1. import {test, chromium} from playwright/test
+
+import 2 named export -
+test - runs playwirght test cases
+chromium - playwright browser object
+from playwirght library
+
+###################################################################
+
+test('test case name', lambda function)
+
+test('name', async() => {}) - syntax
+
+ async = mark function as asynchronus
+ ()  = empty argument
+  =>  = arrow function syntax
+  {} = function body
+
+
+#############################################################
+
+async({page}) =>{}   - page = is Automatically apply fixes/fixture
+
+async() =>{}  - without using page - launching and managing browser manually
+
+########################################3
+
+manually initalising browser
+
+
