@@ -1,0 +1,3 @@
+# Playwright Automation
+
+How to create Playwright project from initial stage
